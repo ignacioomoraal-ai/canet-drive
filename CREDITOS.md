@@ -33,6 +33,7 @@ Convertidos y optimizados para el juego (piezas separadas, texturas reducidas). 
 | Lamborghini Revuelto | FREE - High Quality Lamborghini Revuelto | Navarion | CC-BY-NC-4.0 | https://sketchfab.com/3d-models/free-high-quality-lamborghini-revuelto-ff366baa4bcc454c968e2fd30f0d76fd |
 | Lamborghini Revuelto 3.0 | Revuelto 3.0™️ | SDC PERFORMANCE™️ | CC-BY-4.0 | https://sketchfab.com/3d-models/revuelto-30tm-669d08892c9048e0897b053ab3f8e251 |
 | Lamborghini Centenario | Lamborghini Centenario LP-770 Interior SDC | SDC PERFORMANCE™️ | CC-BY-4.0 | https://sketchfab.com/3d-models/lamborghini-centenario-lp-770-interior-sdc-d679af35b5694301a185c7454a700c73 |
+| Lamborghini Countach LPI 800-4 | — | no consta en el archivo | no consta en el archivo | — |
 | Lamborghini Terzo Millennio | ( FREE ) Lamborghini Terzo Millennio | SDC PERFORMANCE™️ | CC-BY-NC-4.0 | https://sketchfab.com/3d-models/free-lamborghini-terzo-millennio-7ad3dffa9d344c3c978eafcc220cb709 |
 | Mercedes SLS AMG | 2010 Mercedes SLS AMG | Dave Love SketchFab | CC-BY-4.0 | https://sketchfab.com/3d-models/2010-mercedes-sls-amg-fa3fd5eeea674f37bb03283f2c53d563 |
 | Porsche 911 Turbo S | Porsche 911 with interior | n.brizitskaya | CC-BY-4.0 | https://sketchfab.com/3d-models/porsche-911-with-interior-877b1bc1739f4a2bb65d62fd7ffd9f75 |
@@ -44,3 +45,18 @@ Convertidos y optimizados para el juego (piezas separadas, texturas reducidas). 
 | Ford Mustang Shelby GT500 | Ford Mustang Shelby GT500 | Jiaxing | CC-BY-4.0 | https://sketchfab.com/3d-models/ford-mustang-shelby-gt500-0eaa7a16796540f29461ddae05ecdeb3 |
 | Ford Mustang 1969 John Bowe | Ford Mustang John Bowe 1969 | www.vecarz.com | vecarz | CC-BY-4.0 | https://sketchfab.com/3d-models/ford-mustang-john-bowe-1969-wwwvecarzcom-91a5454aaf02492a9c7e959b8eb6db9f |
 | Dodge Challenger SRT Demon | Dodge Challenger SRT DEMON SDC | SDC PERFORMANCE™️ | CC-BY-4.0 | https://sketchfab.com/3d-models/dodge-challenger-srt-demon-sdc-54d229c2c0ff4eac8bc872f50b25e36c |
+| 1965 AC Shelby 427 Cobra S/C | 1965 AC Shelby 427 Cobra S/C | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/1965-ac-shelby-427-cobra-sc-b453260185144138808a91a834ac28d4 |
+| 2010 Bugatti Veyron 16.4 Super Sport 431 km/h | 2010 Bugatti Veyron 16.4 Super Sport 431 km/h | Ddiaz Design | CC-BY-4.0 | https://sketchfab.com/3d-models/2010-bugatti-veyron-164-super-sport-431-kmh-0bafa5fd4e754305b01e67510143fdc8 |
+| 2010 Citroën DS Survolt | 2010 Citroën DS Survolt | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2010-citroen-ds-survolt-3530851a413e492d90c8f799ab230f34 |
+| 2016 Bugatti Chiron | 2016 Bugatti Chiron | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2016-bugatti-chiron-065129f73f2849029909d8beeea760ff |
+| 2019 Bugatti Centodieci | 2019 Bugatti Centodieci | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2019-bugatti-centodieci-7647afdfba6b47a086f9b644442ebeb6 |
+| 2019 Bugatti Divo | 2019 Bugatti Divo | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2019-bugatti-divo-7849e9f9cf2347c28fb5e41b1629991c |
+| 2019 Bugatti La Voiture Noire | 2019 Bugatti La Voiture Noire | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2019-bugatti-la-voiture-noire-5a4f0bad5ecb4fccafa2ea36f9bfaeea |
+| 2020 Bugatti Bolide Concept | 2020 Bugatti Bolide Concept | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2020-bugatti-bolide-concept-658684653b154ffba72d5f9511312ca8 |
+| 2020 Bugatti Centodieci | 2020 Bugatti Centodieci | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2020-bugatti-centodieci-8cadea870c3d483fab074c37432c2625 |
+| 2020 Ford Mustang Shelby GT500 | 2020 Ford Mustang Shelby GT500 | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2020-ford-mustang-shelby-gt500-5e864cfc33294b34b7a43c96646bc9f4 |
+| 2021 Bugatti Chiron Super Sport 300+ | 2021 Bugatti Chiron Super Sport 300+ | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2021-bugatti-chiron-super-sport-300-95045eaaf0294dae8ae1d04222575a5c |
+| 2024 Bugatti W16 Mistral | 2024 Bugatti W16 Mistral | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2024-bugatti-w16-mistral-570e7a6d70b14696b81b916f55486271 |
+| 2025 Bugatti Bolide | 2025 Bugatti Bolide | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2025-bugatti-bolide-76e2690a8baf4850a6baeaa245e468eb |
+| 2026 Bugatti Tourbillon | 2026 Bugatti Tourbillon | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2026-bugatti-tourbillon-4f63f5a74611477989cefd9861b9784a |
+| Mersedes-Benz G63 AMG | Mersedes-Benz G63 AMG | Black Snow | CC-BY-4.0 | https://sketchfab.com/3d-models/mersedes-benz-g63-amg-e5e2a1d2238048a1a494b3df983c16bb |
