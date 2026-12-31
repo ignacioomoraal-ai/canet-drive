@@ -60,3 +60,7 @@ Convertidos y optimizados para el juego (piezas separadas, texturas reducidas). 
 | 2025 Bugatti Bolide | 2025 Bugatti Bolide | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2025-bugatti-bolide-76e2690a8baf4850a6baeaa245e468eb |
 | 2026 Bugatti Tourbillon | 2026 Bugatti Tourbillon | Ddiaz Design | CC-BY-NC-SA-4.0 | https://sketchfab.com/3d-models/2026-bugatti-tourbillon-4f63f5a74611477989cefd9861b9784a |
 | Mersedes-Benz G63 AMG | Mersedes-Benz G63 AMG | Black Snow | CC-BY-4.0 | https://sketchfab.com/3d-models/mersedes-benz-g63-amg-e5e2a1d2238048a1a494b3df983c16bb |
+
+## Pantalla de carga
+
+- «Faro de Canet de Berenguer, España, 2015-01-04, DD 100», de Diego Delso (delso.photo), licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Reducida y convertida a WebP; se recorta según la pantalla. https://commons.wikimedia.org/wiki/File:Faro_de_Canet_de_Berenguer,_Espa%C3%B1a,_2015-01-04,_DD_100.JPG
