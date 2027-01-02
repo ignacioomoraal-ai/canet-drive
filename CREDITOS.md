@@ -78,3 +78,13 @@ Modelos de Sketchfab con licencia [CC BY 4.0](https://creativecommons.org/licens
 | UH-60 Black Hawk | Uh60 | manilov.ap | CC BY 4.0 | https://sketchfab.com/3d-models/47b4230a324c4390a105f656ff1210b9 |
 | CH-47 Chinook | Ch47 | manilov.ap | CC BY 4.0 | https://sketchfab.com/3d-models/0b76d30d697d4488bd35dee187d95fac |
 | Eurocopter Tigre | Eurocopter EC665 "Tigre" | helijah | CC BY 4.0 | https://sketchfab.com/3d-models/71a9db4048f6488fbad922812041d0e6 |
+
+## Tren de Cercanías
+
+| En el juego | Título original | Autor | Licencia | Origen |
+|---|---|---|---|---|
+| Civia de Cercanías (4 coches) | Renfe Civia | Rail Island | CC0 (dominio público) | https://factory.railisland.com/model/proc-vehicle-renfe-civia |
+
+El salón interior, los andenes y el edificio de la estación están modelados para el juego. El trazado de las vías sale de © OpenStreetMap contributors (ODbL).
+
+Los interiores de los locales están modelados a mano mirando fotos públicas solo como referencia; ninguna foto va dentro del juego.
