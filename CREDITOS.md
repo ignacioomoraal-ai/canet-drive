@@ -64,3 +64,17 @@ Convertidos y optimizados para el juego (piezas separadas, texturas reducidas). 
 ## Pantalla de carga
 
 - «Faro de Canet de Berenguer, España, 2015-01-04, DD 100», de Diego Delso (delso.photo), licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Reducida y convertida a WebP; se recorta según la pantalla. https://commons.wikimedia.org/wiki/File:Faro_de_Canet_de_Berenguer,_Espa%C3%B1a,_2015-01-04,_DD_100.JPG
+
+## Cazas y helicópteros
+
+Modelos de Sketchfab con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), obtenidos de la colección Objaverse. Modificados para el juego: orientados, puestos a escala real, aligerados y con las hélices separadas.
+
+| En el juego | Título original | Autor | Licencia | Origen |
+|---|---|---|---|---|
+| Eurofighter EF2000 | Ef2000 | manilov.ap | CC BY 4.0 | https://sketchfab.com/3d-models/780348ee7ef1499ebff0cad026196d27 |
+| F-14 Tomcat | F14 | manilov.ap | CC BY 4.0 | https://sketchfab.com/3d-models/af915a32b088402f8b22e31f93af09af |
+| Dassault Rafale | Dassault Rafale | harway | CC BY 4.0 | https://sketchfab.com/3d-models/9f0de396187d48f7aaac0486d12f1a37 |
+| F-16C Falcon | F16-C Falcon | Carlos.Maciel | CC BY 4.0 | https://sketchfab.com/3d-models/4bc2ff75dc584af2afd0aa6bd8b79015 |
+| UH-60 Black Hawk | Uh60 | manilov.ap | CC BY 4.0 | https://sketchfab.com/3d-models/47b4230a324c4390a105f656ff1210b9 |
+| CH-47 Chinook | Ch47 | manilov.ap | CC BY 4.0 | https://sketchfab.com/3d-models/0b76d30d697d4488bd35dee187d95fac |
+| Eurocopter Tigre | Eurocopter EC665 "Tigre" | helijah | CC BY 4.0 | https://sketchfab.com/3d-models/71a9db4048f6488fbad922812041d0e6 |
